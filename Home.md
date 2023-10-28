@@ -24,7 +24,7 @@
 * TypeScript
 
 
-###Ports
+### Ports
 
 *   apiUrl: 'http://localhost:5519',
 *   serverLoggingUrl: 'http://localhost:5519/frontendLogs',
