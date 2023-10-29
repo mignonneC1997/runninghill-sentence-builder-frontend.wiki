@@ -5,6 +5,8 @@
 
 ![Home02](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/homePage02.png)
 
+![Home02](https://github.com/mignonneC1997/runninghill-sentence-builder-frontend/blob/main/sentence-builder/src/assets/images/scroller.png)
+
 
 # Home Page - mobile version
 
